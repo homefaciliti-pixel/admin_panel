@@ -12,7 +12,6 @@ router.post('/whatsapp-order', async (req, res) => {
             customer_phone,
             customer_name,
             order_details,
-            total_amount,
             ai_response_summary
         } = orderData;
 
